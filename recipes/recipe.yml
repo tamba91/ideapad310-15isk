@@ -30,7 +30,6 @@ modules:
         install:
           - com.github.tchx84.Flatseal
           - io.github.flattool.Warehouse
-          - io.github.kolunmi.Bazaar
           - io.missioncenter.MissionCenter
           - org.gnome.Logs
           - org.gnome.baobab
