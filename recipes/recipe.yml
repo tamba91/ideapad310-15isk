@@ -9,8 +9,6 @@ modules:
   - type: dnf
     remove:
       packages:
-        - firefox
-        - firefox-langpacks
         - gnome-software
   
   - type: akmods
